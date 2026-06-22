@@ -1,0 +1,411 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\applications\\service\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\applications\\service\\produtoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\applications\\service\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\applications\\service\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\exceptions\\domainexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\repositories\\tipousuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\repositories\\tipousuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\applications\\conversions\\convertersenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\applications\\conversions\\convertersenha.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\autenticacaodto\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\autenticacaodto\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\autenticacaodto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\autenticacaodto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\produtodto\\atualizarprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\produtodto\\atualizarprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\produtodto\\imagemprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\produtodto\\imagemprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\produtodto\\criarprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\produtodto\\criarprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\produtodto\\lerprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\produtodto\\lerprodutodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\usuariodto\\atualizarsenhausuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\usuariodto\\atualizarsenhausuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\usuariodto\\atualizarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\usuariodto\\atualizarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\usuariodto\\lerusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\usuariodto\\lerusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\usuariodto\\criarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\usuariodto\\criarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\dtos\\tipousuariodto\\lertipousuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\dtos\\tipousuariodto\\lertipousuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\applications\\conversions\\produtoparadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\applications\\conversions\\produtoparadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\contexts\\techstock01context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\contexts\\techstock01context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|c:\\users\\guilh\\onedrive\\desktop\\projetos\\rec2\\tech-back\\techstock02\\techstock02\\interfaces\\itipousuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFDAA788-D04D-4AA4-A3C5-ECB113444E88}|TechStock02\\TechStock02.csproj|solutionrelative:techstock02\\interfaces\\itipousuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoService.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Applications\\Service\\ProdutoService.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Applications\\Service\\ProdutoService.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Applications\\Service\\ProdutoService.cs",
+              "RelativeToolTip": "TechStock02\\Applications\\Service\\ProdutoService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:18:14.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DomainException.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Exceptions\\DomainException.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Exceptions\\DomainException.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Exceptions\\DomainException.cs",
+              "RelativeToolTip": "TechStock02\\Exceptions\\DomainException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:13:33.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Applications\\Service\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Applications\\Service\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Applications\\Service\\UsuarioService.cs",
+              "RelativeToolTip": "TechStock02\\Applications\\Service\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:12:26.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TipoUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Repositories\\TipoUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Repositories\\TipoUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Repositories\\TipoUsuarioRepository.cs",
+              "RelativeToolTip": "TechStock02\\Repositories\\TipoUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:11:00.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "TechStock02\\Repositories\\ProdutoRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:09:24.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ConverterSenha.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Applications\\Conversions\\ConverterSenha.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Applications\\Conversions\\ConverterSenha.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Applications\\Conversions\\ConverterSenha.cs",
+              "RelativeToolTip": "TechStock02\\Applications\\Conversions\\ConverterSenha.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:08:00.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\AutenticacaoDTO\\TokenDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\AutenticacaoDTO\\TokenDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\AutenticacaoDTO\\TokenDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\AutenticacaoDTO\\TokenDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:04:38.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\AutenticacaoDTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\AutenticacaoDTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\AutenticacaoDTO\\LoginDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\AutenticacaoDTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:04:18.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "TechStock02\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA0wEUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:39:21.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AtualizarProdutoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\ProdutoDTO\\AtualizarProdutoDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\ProdutoDTO\\AtualizarProdutoDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\ProdutoDTO\\AtualizarProdutoDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\ProdutoDTO\\AtualizarProdutoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:02:42.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ImagemProdutoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\ProdutoDTO\\ImagemProdutoDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\ProdutoDTO\\ImagemProdutoDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\ProdutoDTO\\ImagemProdutoDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\ProdutoDTO\\ImagemProdutoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:02:17.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CriarProdutoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\ProdutoDTO\\CriarProdutoDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\ProdutoDTO\\CriarProdutoDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\ProdutoDTO\\CriarProdutoDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\ProdutoDTO\\CriarProdutoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:01:42.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LerProdutoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\ProdutoDTO\\LerProdutoDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\ProdutoDTO\\LerProdutoDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\ProdutoDTO\\LerProdutoDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\ProdutoDTO\\LerProdutoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:01:15.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AtualizarSenhaUsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\UsuarioDTO\\AtualizarSenhaUsuarioDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\UsuarioDTO\\AtualizarSenhaUsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\UsuarioDTO\\AtualizarSenhaUsuarioDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\UsuarioDTO\\AtualizarSenhaUsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:00:33.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AtualizarUsuarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\UsuarioDTO\\AtualizarUsuarioDto.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\UsuarioDTO\\AtualizarUsuarioDto.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\UsuarioDTO\\AtualizarUsuarioDto.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\UsuarioDTO\\AtualizarUsuarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T19:00:02.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LerUsuarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\UsuarioDTO\\LerUsuarioDto.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\UsuarioDTO\\LerUsuarioDto.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\UsuarioDTO\\LerUsuarioDto.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\UsuarioDTO\\LerUsuarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:59:36.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CriarUsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\UsuarioDTO\\CriarUsuarioDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\UsuarioDTO\\CriarUsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\UsuarioDTO\\CriarUsuarioDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\UsuarioDTO\\CriarUsuarioDTO.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA1wAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:51:06.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LerTipoUsuarioDTO.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\TipoUsuarioDTO\\LerTipoUsuarioDTO.cs",
+              "RelativeDocumentMoniker": "TechStock02\\DTOs\\TipoUsuarioDTO\\LerTipoUsuarioDTO.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\DTOs\\TipoUsuarioDTO\\LerTipoUsuarioDTO.cs",
+              "RelativeToolTip": "TechStock02\\DTOs\\TipoUsuarioDTO\\LerTipoUsuarioDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:50:26.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProdutoParaDto.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Applications\\Conversions\\ProdutoParaDto.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Applications\\Conversions\\ProdutoParaDto.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Applications\\Conversions\\ProdutoParaDto.cs",
+              "RelativeToolTip": "TechStock02\\Applications\\Conversions\\ProdutoParaDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwA4AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:44:33.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Interfaces\\IProdutoRepository.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Interfaces\\IProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Interfaces\\IProdutoRepository.cs",
+              "RelativeToolTip": "TechStock02\\Interfaces\\IProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:38:33.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "TechStock02\\Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:37:57.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ITipoUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Interfaces\\ITipoUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Interfaces\\ITipoUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Interfaces\\ITipoUsuarioRepository.cs",
+              "RelativeToolTip": "TechStock02\\Interfaces\\ITipoUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:36:18.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TechStock01Context.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Contexts\\TechStock01Context.cs",
+              "RelativeDocumentMoniker": "TechStock02\\Contexts\\TechStock01Context.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\Desktop\\Projetos\\Rec2\\Tech-Back\\TechStock02\\TechStock02\\Contexts\\TechStock01Context.cs",
+              "RelativeToolTip": "TechStock02\\Contexts\\TechStock01Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:31:45.817Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
