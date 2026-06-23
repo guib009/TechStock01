@@ -1,0 +1,113 @@
+.pagina_principal {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #f8fafc;
+}
+
+.split_container {
+  display: flex;
+  min-height: 100vh;
+  width: 100vw;
+}
+
+.lado_esquerdo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  background-color: #ffffff;
+}
+
+.card_login {
+  width: 100%;
+  max-width: 400px;
+}
+
+.container_logo {
+  margin-bottom: 32px;
+}
+
+.logo_titulo {
+  font-size: 32px;
+  font-weight: 800;
+  color: #0070f3;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.5px;
+}
+
+.verde {
+  color: #28a745;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.grupo_input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.grupo_input label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.grupo_input input {
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.grupo_input input:focus {
+  border-color: #0070f3;
+}
+
+.btn_entrar {
+  background-color: #0070f3;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+}
+
+.btn_entrar:hover {
+  background-color: #28a745;
+}
+
+.lado_direito {
+  flex: 1;
+  background-color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.imagem_banner {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
