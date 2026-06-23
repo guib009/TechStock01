@@ -4,7 +4,7 @@
     {
         public int TipoId { get; set; }
 
-        public string? NomeTipo { get; set; }
+        public string? NomeTipo { get; set; } = null;
 
     }
 }

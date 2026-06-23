@@ -62,7 +62,7 @@ namespace TechStock02.Applications.Service
                 Descricao = dto.Descricao,
                 Preco = dto.Preco,
                 Quantidade = dto.Quantidade,
-                Imagem = ImagemParaBytes.ConverterImagemParaBytes(dto.Imagem)
+                //Imagem = ImagemParaBytes.ConverterImagemParaBytes(dto.Imagem)
             };
 
             _repository.Adicionar(produtoCriado);

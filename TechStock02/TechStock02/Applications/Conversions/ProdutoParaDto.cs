@@ -1,4 +1,5 @@
 ﻿using TechStock02.Domains;
+using TechStock02.DTOs.ProdutoDTO;
 
 namespace TechStock02.Applications.Conversions
 {
@@ -20,5 +21,6 @@ namespace TechStock02.Applications.Conversions
             return produtoDto;
         }
         //Converte a 
+    }
 }
     

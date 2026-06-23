@@ -144,3 +144,7 @@ C:\Users\guilh\OneDrive\Desktop\Projetos\Rec2\Tech-Back\TechStock02\TechStock02\
 C:\Users\guilh\OneDrive\Desktop\Projetos\Rec2\Tech-Back\TechStock02\TechStock02\obj\Debug\net8.0\TechStock02.pdb
 C:\Users\guilh\OneDrive\Desktop\Projetos\Rec2\Tech-Back\TechStock02\TechStock02\obj\Debug\net8.0\TechStock02.genruntimeconfig.cache
 C:\Users\guilh\OneDrive\Desktop\Projetos\Rec2\Tech-Back\TechStock02\TechStock02\obj\Debug\net8.0\ref\TechStock02.dll
+C:\Users\guilh\OneDrive\Desktop\Projetos\Rec2\Tech-Back\TechStock02\TechStock02\obj\Debug\net8.0\TechStock02.sourcelink.json
+C:\Users\guilh\OneDrive\Desktop\Projetos\Rec2\Tech-Back\TechStock02\TechStock02\bin\Debug\net8.0\DotNetEnv.dll
+C:\Users\guilh\OneDrive\Desktop\Projetos\Rec2\Tech-Back\TechStock02\TechStock02\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\guilh\OneDrive\Desktop\Projetos\Rec2\Tech-Back\TechStock02\TechStock02\bin\Debug\net8.0\Superpower.dll

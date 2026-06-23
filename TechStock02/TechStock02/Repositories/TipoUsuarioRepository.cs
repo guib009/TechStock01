@@ -1,14 +1,21 @@
 ﻿using TechStock02.Contexts;
 using TechStock02.Domains;
+using TechStock02.Interfaces;
 
-namespace TechStock02.Repositories
+namespace TechStock01.Repositories
 {
-    public class TipoUsuarioRepository
+    public class TipoUsuarioRepository : ITipoUsuarioRepository
     {
         private readonly TechStock01Context _context;
         public TipoUsuarioRepository(TechStock01Context context)
         {
             _context = context;
+        }
+        //Dps de uns 15 minutos percebi que tava mostrar ONDE o tipo do usuario ia estar
+
+        public List<TipoUsuario> List()
+        {
+            throw new NotImplementedException();
         }
 
         public List<TipoUsuario> Listar()
@@ -20,6 +27,5 @@ namespace TechStock02.Repositories
         {
             return _context.TipoUsuario.Find(id);
         }
-
     }
 }
